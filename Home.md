@@ -10,7 +10,7 @@
 - [Technical Implementation](technical-implementation-wiki)
 - [Musical Composition Structure](musical-composition-structure)
 - [Accessibility & Inclusivity](accessibility-inclusivity-wiki)
-- [RITEC-8 Framework Integration](ritec-8-framework-wiki)
+- [RITEC-8 Framework Integration](ritec-8-framework)
 - [Development Roadmap](development-roadmap-wiki)
 - [Research Components](research-components-wiki)
 - [Team & Collaborators](team-collaborators)
