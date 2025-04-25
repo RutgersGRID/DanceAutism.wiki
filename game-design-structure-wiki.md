@@ -2,7 +2,7 @@
 
 The Brain Dance Game translates Anne Green Gilbert's proven movement methodology into an engaging digital experience with consistent structure and clear progression paths. The design prioritizes accessibility, predictability, and positive reinforcement to meet the needs of neurodivergent users.
 
-![Image](https://github.com/user-attachments/assets/d9c69aa5-210d-4e9e-937b-f9a4af463119)
+[Image](https://github.com/user-attachments/assets/d9c69aa5-210d-4e9e-937b-f9a4af463119)
 
 ## Game Flow
 
