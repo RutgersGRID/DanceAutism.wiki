@@ -7,7 +7,7 @@
 - [Brain Dance Methodology](brain-dance-methodology-wiki)
 - [Game Design & Structure](game-design-structure-wiki)
 - [User Personas & Journey Maps](user-personas-journey-wiki)
-- [Technical Implementation](technical-implementation-wiki)
+- [Technical Implementation](technical-implementation)
 - [Musical Composition Structure](musical-composition-structure)
 - [Accessibility & Inclusivity](accessibility-inclusivity-wiki)
 - [RITEC-8 Framework Integration](ritec-8-framework)
