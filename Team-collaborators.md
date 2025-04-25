@@ -1,8 +1,24 @@
-[# Team & Collaborators
+# Team & Collaborators
 
 The Brain Dance Game brings together a multidisciplinary team of experts from dance, game development, music composition, and therapeutic movement. This collaborative approach ensures that the project incorporates best practices from multiple fields while maintaining a focus on the needs of neurodivergent users.
 
 ## Core Team
+
+### Project Management
+**Kenny Chen (University Online Educational Services - UOES) - Project Manager and Game Designer**
+- Overall project coordination and timeline management
+- Game design documentation and feature prioritization
+- Visual direction and aesthetic decisions
+- User interface design
+- Stakeholder communication and resource allocation
+- Integration of therapeutic goals with game mechanics
+- User experience design oversight
+
+**Contribution to User Experience:**
+- **Alex:** Ensures coordination challenges are addressed in game progression
+- **Jamie:** Maintains focus on visual learning needs in design documentation
+- **Maya:** Integrates flexible engagement options into project scope
+- **Dr. Taylor:** Facilitates communication between therapeutic experts and development team
 
 ### Dance Expertise
 **Natalie Schultz-Kahwaty (Mason Gross Dance)**
@@ -19,12 +35,19 @@ The Brain Dance Game brings together a multidisciplinary team of experts from da
 - **Dr. Taylor:** Ensures therapeutic validity of movement patterns
 
 ### Game Development
-**Richard Anderson & Michael Gradin (Game Research and Immersive Design - GRID)**
+**Richard Anderson (University Online Educational Services - UOES)**
 - Core software development
 - Camera integration and motion detection
 - User interface design
 - Game mechanics implementation
 - Technical architecture
+
+**Michael Gradin (Assistant Director, University Online Educational Services - UOES)**
+- Technical consultation and oversight
+- Development resource management
+- Quality assurance coordination
+- Platform compatibility testing
+- Technical documentation
 
 **Contribution to User Experience:**
 - **Alex:** Creates customizable interface for sensory preferences
@@ -67,7 +90,7 @@ This distribution ensures balanced attention to technical implementation, design
 
 ### Academic Partners
 - Mason Gross School of the Arts
-- Game Research and Immersive Design (GRID)
+- University Online Educational Services (UOES)
 - PhD program in Music at the RU School of Graduate Studies
 
 ### Therapeutic Consultants
@@ -157,4 +180,4 @@ This approach honors the collaborative nature of the project while ensuring appr
 
 **User Impact:**
 - **All Users:** Benefit from truly integrated multidisciplinary approach
-- **Research Community:** Clear attribution supports academic integrity](https://drive.google.com/file/d/1wuvZ4l3fkbU332VT3rlASPkghlaRKWja/view)
+- **Research Community:** Clear attribution supports academic integrity
