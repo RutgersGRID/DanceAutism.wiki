@@ -2,6 +2,8 @@
 
 The Brain Dance Game has been designed around four detailed user personas, each representing key target audiences. These personas guide development decisions and help ensure the game meets diverse user needs at each stage of their experience.
 
+See also: [HMRC's Virtual Empathy Hub](https://personas-prototype.herokuapp.com/)
+
 ## Persona 1: Alex (16 years old)
 
 ### Background
