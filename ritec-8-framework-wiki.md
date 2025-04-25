@@ -1,6 +1,6 @@
 # RITEC-8 Framework Integration
 
-The Brain Dance Game incorporates the UNICEF Responsible Innovation in Technology for Children (RITEC-8) framework, which maps how digital experiences affect children's well-being. Although designed for users of various ages, these principles are especially important for our younger users like Jamie and provide valuable structure for all users.
+The Brain Dance Game incorporates the [UNICEF Responsible Innovation in Technology for Children (RITEC-8) framework](https://www.unicef.org/childrightsandbusiness/workstreams/responsible-technology/online-gaming/ritec-design-toolbox), which maps how digital experiences affect children's well-being. Although designed for users of various ages, these principles are especially important for our younger users like Jamie and provide valuable structure for all users.
 ![Image](https://github.com/user-attachments/assets/c83c9265-f0da-42e4-9049-fc5879291268)
 
 ![Image](https://github.com/user-attachments/assets/768d5ec0-bed4-4c03-a1cf-6c43fa1e1c0c)
