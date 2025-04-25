@@ -145,6 +145,7 @@ Vertical slice will focus on the Cross Lateral pattern:
 - Symbol highlighting coordinated with expected movements
 - Tutorial explaining symbol meanings
 - Option to adjust symbol visibility and size
+![Image](https://github.com/user-attachments/assets/a31ddbfb-28ef-4ff8-b78b-833082143b8a)
 
 ### 5.3 Interface Design
 - Large, clear touch targets
