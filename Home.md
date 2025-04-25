@@ -35,12 +35,6 @@ The game serves as a digital extension of successful in-person community dance c
 - Customizable settings for sensory sensitivities
 - Original music composed specifically for the game
 
-## Project Foundation
-
-The Brain Dance Game builds upon existing community dance classes for Parkinson's and other neuromuscular conditions, as well as for neurodivergent communities. These classes have demonstrated positive health outcomes and improved quality of life for participants.
-
-### Background
-The project addresses a need for continued momentum in building enrollments in therapeutic dance programs, especially for vulnerable populations dealing with health challenges post-pandemic. It also serves neurodivergent individuals who may be habituated to narrowed social engagement and wary of new opportunities.
 
 ### Core Objectives
 1. Provide dance classes for neurodivergent individuals who cannot or prefer not to leave home
