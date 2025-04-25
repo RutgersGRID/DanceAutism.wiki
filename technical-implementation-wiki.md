@@ -38,6 +38,7 @@ The game uses Movement4Motion (m4m), a command-line tool for real-time pose dete
 
 ### Depth Mapping
 https://github.com/user-attachments/assets/b0d24bcb-76aa-472d-b172-b5a530c80408
+
 https://github.com/user-attachments/assets/5c02f6aa-fe99-403a-810f-1b4130c00ed7
 
 Depth Anything CLI creates 3D depth-mapped visuals for understanding movement dynamics:
