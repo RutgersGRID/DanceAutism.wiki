@@ -17,6 +17,10 @@ The Brain Dance Game combines several technical components to create an accessib
 - **Dr. Taylor:** Accessible technology for diverse client families
 
 ### Pose Detection
+![Image](https://github.com/user-attachments/assets/3a64bccc-aaa1-4634-b1db-29f6cfc5fd5d)
+
+[Video](https://drive.google.com/file/d/1wuvZ4l3fkbU332VT3rlASPkghlaRKWja/view)
+
 The game uses Movement4Motion (m4m), a command-line tool for real-time pose detection and motion recording that:
 
 - Detects poses in existing videos and live camera feed
