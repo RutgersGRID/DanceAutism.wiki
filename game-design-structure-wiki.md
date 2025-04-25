@@ -14,10 +14,10 @@ The game follows a structured flow designed to provide consistency and clarity:
 - **Orientation:** Brief explanation of Brain Dance and game structure
 
 **User Impact:**
-- **Alex:** Predictable introduction reduces anxiety about new experiences
-- **Jamie:** Clear initial structure helps understand what will happen next
-- **Maya:** Quick setup accommodates limited time and space
-- **Dr. Taylor:** Professional introduction establishes therapeutic credibility
+- **[Alex:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-1-alex-16-years-old)** Predictable introduction reduces anxiety about new experiences
+- **[Jamie:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-3-jamie-10-years-old)** Clear initial structure helps understand what will happen next
+- **[Maya:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-2-maya-21-years-old)** Quick setup accommodates limited time and space
+- **[Dr. Taylor:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-4-dr-taylor-42-years-old)** Professional introduction establishes therapeutic credibility
 
 ### 2. Hub World
 - **Central Interface:** Visual representation of the 8 Brain Dance components
@@ -26,9 +26,9 @@ The game follows a structured flow designed to provide consistency and clarity:
 - **Settings Access:** Customization options for accessibility preferences
 
 **User Impact:**
-- **Alex:** Clear visual organization reduces decision overwhelm
-- **Maya:** Flexibility to choose activities based on current energy and mood
-- **Jamie:** Consistent return point helps with transitions between activities
+- **[Alex:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-1-alex-16-years-old)** Clear visual organization reduces decision overwhelm
+- **[Maya:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-2-maya-21-years-old)** Flexibility to choose activities based on current energy and mood
+- **[Jamie:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-3-jamie-10-years-old)** Consistent return point helps with transitions between activities
 - **Dr. Taylor:** Can guide clients to specific components based on therapeutic goals
 
 ### 3. Activity Flow (consistent for all components)
@@ -61,10 +61,10 @@ Each Brain Dance component follows the same structure:
    - Return to Hub World
 
 **User Impact:**
-- **Alex:** Consistent structure reduces anxiety about what comes next
-- **Jamie:** Clear progression supports transitions between activities
+- **[Alex:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-1-alex-16-years-old)** Consistent structure reduces anxiety about what comes next
+- **[Jamie:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-3-jamie-10-years-old)** Clear progression supports transitions between activities
 - **Maya:** Defined segments help maintain focus and motivation
-- **Dr. Taylor:** Structured approach aligns with therapeutic best practices
+- **[Dr. Taylor:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-4-dr-taylor-42-years-old)** Structured approach aligns with therapeutic best practices
 
 ### 4. Game Cycle
 - Player returns to Hub after completing an activity
@@ -99,10 +99,10 @@ The vertical slice includes several types of cross-lateral movements:
 - Eye-tracking exercises for vertical movement
 
 **User Impact:**
-- **Alex:** These exercises specifically target coordination challenges
-- **Jamie:** Support development of reading/writing skills that require midline crossing
-- **Maya:** Complex movement patterns engage focus and reduce boredom
-- **Dr. Taylor:** Component demonstrates key therapeutic movement patterns
+- **[Alex:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-1-alex-16-years-old)** These exercises specifically target coordination challenges
+- **[Jamie:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-3-jamie-10-years-old)** Support development of reading/writing skills that require midline crossing
+- **[Maya:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-2-maya-21-years-old)** Complex movement patterns engage focus and reduce boredom
+- **[Dr. Taylor:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-4-dr-taylor-42-years-old)** Component demonstrates key therapeutic movement patterns
 
 ## Gameplay Mechanics
 
@@ -126,10 +126,10 @@ The vertical slice includes several types of cross-lateral movements:
 - **Settings Menu:** Customizable options for accessibility
 
 **User Impact:**
-- **Alex:** Non-competitive scoring reduces anxiety about performance
+- **[Alex:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-1-alex-16-years-old)** Non-competitive scoring reduces anxiety about performance
 - **Jamie:** Clear visual feedback confirms correct movements
-- **Maya:** Variable difficulty maintains engagement
-- **Dr. Taylor:** Detailed metrics provide assessment data
+- **[Maya:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-2-maya-21-years-old)** Variable difficulty maintains engagement
+- **[Dr. Taylor:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-4-dr-taylor-42-years-old)** Detailed metrics provide assessment data
 
 ## Visual Storyboard
 
@@ -159,7 +159,7 @@ Original music by Aaron Vaders-Collins features two distinct styles:
    - Supports more active movement sections
 
 **User Impact:**
-- **Alex:** Distinct audio cues help understand transitions
-- **Maya:** Musical variety prevents boredom
-- **Jamie:** Clear sonic patterns support learning
-- **Dr. Taylor:** Appropriate tempos for different movement patterns
+- **[Alex:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-1-alex-16-years-old)** Distinct audio cues help understand transitions
+- **[Maya:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-2-maya-21-years-old)** Musical variety prevents boredom
+- **[Jamie:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-3-jamie-10-years-old)** Clear sonic patterns support learning
+- **[Dr. Taylor:](https://github.com/RutgersGRID/DanceAutism/wiki/user-personas-journey-wiki#persona-4-dr-taylor-42-years-old)** Appropriate tempos for different movement patterns
