@@ -1,4 +1,4 @@
-# Team & Collaborators
+[# Team & Collaborators
 
 The Brain Dance Game brings together a multidisciplinary team of experts from dance, game development, music composition, and therapeutic movement. This collaborative approach ensures that the project incorporates best practices from multiple fields while maintaining a focus on the needs of neurodivergent users.
 
@@ -157,4 +157,4 @@ This approach honors the collaborative nature of the project while ensuring appr
 
 **User Impact:**
 - **All Users:** Benefit from truly integrated multidisciplinary approach
-- **Research Community:** Clear attribution supports academic integrity
+- **Research Community:** Clear attribution supports academic integrity](https://drive.google.com/file/d/1wuvZ4l3fkbU332VT3rlASPkghlaRKWja/view)
