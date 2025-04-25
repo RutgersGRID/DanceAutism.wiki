@@ -13,7 +13,7 @@
 - [RITEC-8 Framework Integration](ritec-8-framework-wiki)
 - [Development Roadmap](development-roadmap-wiki)
 - [Research Components](research-components-wiki)
-- [Team & Collaborators](team-collaborators-wiki)
+- [Team & Collaborators](team-collaborators)
 - [Resources & References](resources-references-wiki)
 
 ## Project at a Glance
