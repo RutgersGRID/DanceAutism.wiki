@@ -11,6 +11,7 @@
 - [Musical Composition Structure](musical-composition-structure)
 - [Accessibility & Inclusivity](accessibility-inclusivity-wiki)
 - [RITEC-8 Framework Integration](ritec-8-framework)
+- [RITEC-8 and Accessibility Implementation Matrix](https://rutgersgrid.github.io/DanceAutism/ritec8-grid-matrix)
 - [Development Roadmap](development-roadmap-wiki)
 - [Research Components](research-components-wiki)
 - [Team & Collaborators](team-collaborators)
