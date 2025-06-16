@@ -10,6 +10,7 @@ This reference outlines key pose detection models available for use with **Unity
 ## 🧠 Unity Sentis-Compatible Models
 
 ### 🔹 **BodyPixSentis**
+[Repo](https://github.com/keijiro/BodyPixSentis)
 BodyPixSentis is a Unity-compatible adaptation of **Google’s BodyPix** model, integrated through the **Sentis** framework. It provides real-time person segmentation and 2D pose estimation.
 
 - **Model Origin**: Google TensorFlow.js
@@ -20,6 +21,7 @@ BodyPixSentis is a Unity-compatible adaptation of **Google’s BodyPix** model, 
 - **Unity Integration**: ✅ Via ONNX, supports real-time webcam input and visualization
 
 ### 🔹 **BlazePose for Unity (Sentis Version)**
+[Repo](https://github.com/alibros/blazepose-unity)
 - **Model Origin**: Google MediaPipe
 - **Variants**: Lite, Full, Heavy
 - **Pose Type**: 33 landmarks with optional z-axis (depth)
@@ -33,6 +35,7 @@ BodyPixSentis is a Unity-compatible adaptation of **Google’s BodyPix** model, 
 - **Availability**: Not in Unity Sentis by default; requires conversion to ONNX
 
 ### 🔹 **YOLO-NAS Pose**
+[repo](https://github.com/Deci-AI/super-gradients/blob/master/YOLONAS-POSE.md)
 - **Strength**: High-speed detection (425 FPS on GPU)
 - **Pose Type**: 2D keypoints
 - **Use Case**: Performance-critical applications
