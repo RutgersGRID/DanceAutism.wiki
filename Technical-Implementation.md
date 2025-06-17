@@ -21,7 +21,7 @@ The Brain Dance Game combines several technical components to create an accessib
 
 [Video](https://drive.google.com/file/d/1wuvZ4l3fkbU332VT3rlASPkghlaRKWja/view)
 
-The game uses Movement4Motion (m4m), a command-line tool for real-time pose detection and motion recording that:
+The game uses [Movement4Motion (m4m)](https://github.com/RutgersGRID/m4m), a command-line tool for real-time pose detection and motion recording that:
 
 - Detects poses in existing videos and live camera feed
 - Records motions for playback in 2D and 3D environments
