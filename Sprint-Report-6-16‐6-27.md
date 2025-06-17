@@ -8,6 +8,8 @@ We’ve successfully expanded our team with the addition of **Jackie Firme**, a 
 
 The game design team has also gained valuable insights from a recent [workshop](https://rudocs.monday.com/boards/5450147883/pulses/9313302230), which will inform future design iterations. Our music team has made excellent progress in defining a unique musical approach, blending lo-fi hip hop, chamber music, and post-minimalism, and has already produced initial tracks.
 
+1. [Link to 6/16/25 Sprint Meeting Summary](https://rudocs.monday.com/boards/5450147883/pulses/5450148623/posts/4210446215)
+
 ---
 
 ## Action Items & Pending Content
