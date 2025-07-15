@@ -25,8 +25,9 @@ Below is a summary of the user stories the team is actively working on in the cu
 | **Audio** |                       |              |             |
 | [Design Cross Lateral Music: As a composer, I want to create music that aligns with the goals of the game](https://rudocs.monday.com/boards/5450147883/pulses/8486359826)                                  | Aaron Vaders-Collins  | 5            | In Progress |
 | [Music Documentation - As a team member, developer, artist, I would like to read the documentation for the music to inform me on the design of the game, characters, and technical implemenation](https://rudocs.monday.com/boards/5450147883/pulses/9586851474) | Aaron Vaders-Collins  |              | In Progress |
-| **Video** |                       |              |             |
+| **Dance** |                       |              |             |
 | [Videos: Create low, mid, high choreography so that designer, developer and musician can base their next steps on](https://rudocs.monday.com/boards/5450147883/pulses/8701701003)                          | Natalie Schultz-Kahwaty|              | In Progress |
+| [Verbal Cues List: As a developer/designer, I would like the list of verbal cues used in the activities to reference for the design/development process](https://rudocs.monday.com/boards/5450147883/pulses/9594565698)                          | Natalie Schultz-Kahwaty|              | In Progress |
 
 ## Meeting Summary: Project Backlog and Updates (July 10, 2025)
 
