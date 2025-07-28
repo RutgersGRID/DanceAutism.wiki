@@ -2,27 +2,40 @@
 
 This page provides an overview of the current, past, and potential grant funding for the Dance Autism project.
 
+> **Note to the Team:** This wiki page should be a living document. As we identify or apply for new grants, please update this page with information about the funding source, application deadlines, and proposed deliverables. This will help keep the entire team aligned on our funding strategy and project commitments.
+
 ### Current & Past Funding
 
 **GKV Foundation**
-
-The project has previously received funding from the GKV Foundation. A grant for the 2022 calendar year subsidized instructor fees and student tuition for our community dance classes. This grant cycle concluded in January 2023.
+A grant for the 2022 calendar year from the GKV Foundation subsidized instructor fees and student tuition based on need. This grant cycle concluded in January 2023.
 
 **NJ Health Foundation**
-
-A budget justification was prepared for a calendar year 2023 grant from the NJ Health Foundation. This funding was sought to maintain the momentum of existing community dance classes, which have demonstrated positive health outcomes and improved quality of life for participants. The goal was to prevent an interruption in services and support continued enrollment, especially for vulnerable and neurodivergent populations.
+A budget justification was prepared for a calendar year 2023 grant from the NJ Health Foundation. This funding was sought to maintain the momentum of existing community dance classes, which have demonstrated positive health outcomes and improved quality of life for participants.
 
 ### Secured & Potential Future Funding
 
 **Karma Foundation**
-
-We have successfully secured a grant from The Karma Foundation. This foundation provides support to organizations in several areas, including arts and culture, autism, and health and human services.
-
+We have successfully secured a grant from The Karma Foundation.
 * **Website:** [https://www.karmafoundation.org/the-karma-foundation/](https://www.karmafoundation.org/the-karma-foundation/)
 
 **Rutgers Innovation Awards**
-
-The Rutgers Innovation Awards represent a future funding opportunity. These awards recognize university researchers who have developed breakthrough ideas with the potential for significant societal impact.
-
+The Rutgers Innovation Awards represent a future funding opportunity.
 * **Note:** The application deadline for the 2025 awards has already passed, but this remains a key opportunity for future cycles.
 * **Website:** [https://research.rutgers.edu/rutgers-innovation-awards](https://research.rutgers.edu/rutgers-innovation-awards)
+
+### Grant Deliverables
+
+The provided documentation outlines several deliverables, primarily from the grant justification submitted to the NJ Health Foundation.
+
+**Proposed Deliverables (from NJ Health Foundation Justification)**
+* **Digital Game Development:**
+    * Create a digital game to provide dance classes for neurodivergent individuals who are unable or unwilling to leave home.
+    * Design the at-home dance game to be a potential stepping-stone for users to eventually enroll in face-to-face classes.
+    * The game's design will be based on the 8 components of the Brain Dance.
+
+* **Technical Demonstration & Design Documents:**
+    * Create a technical demo that includes video capture, pose detection, and integration of concept art and audio.
+    * Develop an expanded storyboard and a comprehensive game design document that outlines the game's flow, scenes, user interface, and scoring system.
+
+**Past Grant Deliverables (GKV Foundation)**
+* A 2022 grant from the GKV Foundation was used for subsidizing instructor fees and student tuition based on need.
