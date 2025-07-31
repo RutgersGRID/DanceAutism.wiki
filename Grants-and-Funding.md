@@ -12,6 +12,8 @@ A grant for the 2022 calendar year from the GKV Foundation subsidized instructor
 **NJ Health Foundation**
 A budget justification was prepared for a calendar year 2023 grant from the NJ Health Foundation. This funding was sought to maintain the momentum of existing community dance classes, which have demonstrated positive health outcomes and improved quality of life for participants.
 
+- [Link to grant document on monday](https://rudocs.monday.com/boards/5450147883/pulses/8268563380)
+
 ### Secured & Potential Future Funding
 
 **Karma Foundation**
