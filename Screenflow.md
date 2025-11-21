@@ -2,7 +2,7 @@
 
 ## 1. Title Screen
 
-![Title Screen](Screenflow_Images/1__Title-Screen.png)
+![Title Screen](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/1__Title-Screen.png)
 
 The Welcome/Title Screen.
 Assets:
@@ -21,7 +21,7 @@ Assets:
 
 ## 2. Setup 1
 
-![Setup 1](Screenflow_Images/2__Setup1.png)
+![Setup 1](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/2__Setup1.png)
 
 Setup1 - Room Setup
 Assets:
@@ -42,7 +42,7 @@ Assets:
 
 ## 3. Setup 2
 
-![Setup 2](Screenflow_Images/3__Setup2.png)
+![Setup 2](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/3__Setup2.png)
 
 Setup2 - Webcam Setup 1
 Assets:
@@ -64,7 +64,7 @@ Assets:
 
 ## 4. Setup 3
 
-![Setup 3](Screenflow_Images/4__Setup3.png)
+![Setup 3](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/4__Setup3.png)
 
 Setup3 - Webcam Setup 2
 Assets:
@@ -86,7 +86,7 @@ Assets:
 
 ## 5. Setup 4
 
-![Setup 4](Screenflow_Images/5__Setup4.png)
+![Setup 4](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/5__Setup4.png)
 
 Setup4 - Lighting
 Assets:
@@ -108,7 +108,7 @@ Assets:
 
 ## 6. Setup 5
 
-![Setup 5](Screenflow_Images/6__Setup5.png)
+![Setup 5](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/6__Setup5.png)
 
 Setup5 - Review the Room?
 Assets:
@@ -138,7 +138,7 @@ Assets:
 
 ## 7. Setup 6
 
-![Setup 6](Screenflow_Images/7__Setup6.png)
+![Setup 6](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/7__Setup6.png)
 
 Setup6 - Camera Check 1
 Assets:
@@ -165,7 +165,7 @@ Assets:
 
 ## 8. Setup 7
 
-![Setup 7](Screenflow_Images/8__Setup7.png)
+![Setup 7](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/8__Setup7.png)
 
 Setup7 - Camera Check 2
 Assets:
@@ -194,7 +194,7 @@ Assets:
 
 ## 9. Main Menu - Choose Dance
 
-![Main Menu - Choose Dance](Screenflow_Images/9__Main-Menu__Choose_Dance.png)
+![Main Menu - Choose Dance](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/9__Main-Menu__Choose_Dance.png)
 
 Main Menu - This scren shows all the Brain Dance options, and has buttons that return to the Welcome/Title screen, launch Settings, launch the Music Player, and launch the Your Progress screen.
 
@@ -239,78 +239,78 @@ Assets:
 
 ## 10. Settings - Game Settings
 
-![Settings - Game Settings](Screenflow_Images/10__Settings__Game-Settings.png)
+![Settings - Game Settings](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/10__Settings__Game-Settings.png)
 
 
 
 ## 11. Settings - Sitting Mode
 
-![Settings - Sitting Mode](Screenflow_Images/11_Settings__Sitting_Mode.png)
+![Settings - Sitting Mode](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/11_Settings__Sitting_Mode.png)
 
 ## 12. Settings - Visual Settings
 
-![Settings - Visual Settings](Screenflow_Images/12__Settings__Visual-Settings.png)
+![Settings - Visual Settings](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/12__Settings__Visual-Settings.png)
 
 ## 13. Settings - Audio Settings
 
-![Settings - Audio Settings](Screenflow_Images/13__Settings__Audio-Settings.png)
+![Settings - Audio Settings](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/13__Settings__Audio-Settings.png)
 
 ## 14. Settings - Credits About
 
-![Settings - Credits About](Screenflow_Images/14__Settings_Credits-About.png)
+![Settings - Credits About](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/14__Settings_Credits-About.png)
 
 ## 15. Music Player
 
-![Music Player](Screenflow_Images/15__Music_Player.png)
+![Music Player](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/15__Music_Player.png)
 
 ## 16. Your Progress
 
-![Your Progress](Screenflow_Images/16__Your-Progress.png)
+![Your Progress](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/16__Your-Progress.png)
 
 ## 17. Dance Start - Description of Dance Benefits
 
-![Dance Start - Description of Dance Benefits](Screenflow_Images/17__Dance-Start__(description-of-dance-benefits).png)
+![Dance Start - Description of Dance Benefits](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/17__Dance-Start__(description-of-dance-benefits).png)
 
 ## 18. Dance Demo 1 - Description of Movements
 
-![Dance Demo 1 - Description of Movements](Screenflow_Images/18__Dance-Demo1__(description-of-movements).png)
+![Dance Demo 1 - Description of Movements](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/18__Dance-Demo1__(description-of-movements).png)
 
 ## 19. Dance Demo 2 - Specific Movements
 
-![Dance Demo 2 - Specific Movements](Screenflow_Images/19__Dance-Demo2__(specific-movements).png)
+![Dance Demo 2 - Specific Movements](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/19__Dance-Demo2__(specific-movements).png)
 
 ## 20. Dance Demo 3 - Are You Ready
 
-![Dance Demo 3 - Are You Ready](Screenflow_Images/20__Dance-Demo3__(are-you-ready).png)
+![Dance Demo 3 - Are You Ready](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/20__Dance-Demo3__(are-you-ready).png)
 
 ## 21. Dance Start Countdown
 
-![Dance Start Countdown](Screenflow_Images/21__Dance-Start-Countdown.png)
+![Dance Start Countdown](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/21__Dance-Start-Countdown.png)
 
 ## 22. Dance Screen Example 1 - With Movement Targets
 
-![Dance Screen Example 1 - With Movement Targets](Screenflow_Images/22__Dance-Screen-Example1__(with-movement-targets).png)
+![Dance Screen Example 1 - With Movement Targets](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/22__Dance-Screen-Example1__(with-movement-targets).png)
 
 ## 23. Dance Screen Example 2 - With Game Feedback
 
-![Dance Screen Example 2 - With Game Feedback](Screenflow_Images/23__Dance-Screen-Example2__(with-game-feedback).png)
+![Dance Screen Example 2 - With Game Feedback](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/23__Dance-Screen-Example2__(with-game-feedback).png)
 
 ## 24. Dance Screen Example 3 - Activity Complete
 
-![Dance Screen Example 3 - Activity Complete](Screenflow_Images/24__Dance-Screen-Example3__(activity-complete).png)
+![Dance Screen Example 3 - Activity Complete](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/24__Dance-Screen-Example3__(activity-complete).png)
 
 ## 25. Dance Summary Screen 1 - Playback Recorded Arm Movement and Points Earned
 
-![Dance Summary Screen 1 - Playback Recorded Arm Movement and Points Earned](Screenflow_Images/25__Dance-Summary-Screen1__playback-recorded-arm-movement-and-points-earned.png)
+![Dance Summary Screen 1 - Playback Recorded Arm Movement and Points Earned](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/25__Dance-Summary-Screen1__playback-recorded-arm-movement-and-points-earned.png)
 
 ## 25. Dance Summary Screen 2 - Time Recorded
 
-![Dance Summary Screen 2 - Time Recorded](Screenflow_Images/25__Dance-Summary-Screen2__time-recorded.png)
+![Dance Summary Screen 2 - Time Recorded](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/25__Dance-Summary-Screen2__time-recorded.png)
 
 ## 26. Dance Summary and Totals - This Dance Plus Lifetime Totals
 
-![Dance Summary and Totals - This Dance Plus Lifetime Totals](Screenflow_Images/26__Dance-Summary-and-Totals__(this-dance-plus-lifetime-totals).png)
+![Dance Summary and Totals - This Dance Plus Lifetime Totals](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/26__Dance-Summary-and-Totals__(this-dance-plus-lifetime-totals).png)
 
 ## 27. Dance - Done or Retry
 
-![Dance - Done or Retry](Screenflow_Images/27__Dance__Done-or-Retry.png)
+![Dance - Done or Retry](https://github.com/RutgersGRID/DanceAutism/blob/main/Screenflow_Images/27__Dance__Done-or-Retry.png)
