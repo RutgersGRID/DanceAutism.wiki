@@ -16,7 +16,7 @@
 - [Research Components](research-components-wiki)
 - [Team & Collaborators](team-collaborators)
 - [Resources & References](resources-references-wiki)
-- [Screenflow Documentation](Screenflow.md)
+- [Screenflow Documentation](Screenflow)
 
 ## Project at a Glance
 
