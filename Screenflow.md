@@ -53,13 +53,16 @@ Assets:
 - Instruction
   - Instructional Text - currently "Set the webcam up to your eye level where you plan on paying sitting or standing"
 - Example Image
-  - There needs to be an image that demonstrates/explains the eye-level need - it should also clearly show that the player needs to be at least a few feet away from the screen.
+  - There needs to be an image that demonstrates/explains the eye-level need
+  - storyboard image: https://rutgers.app.box.com/file/2053549965527
 - Back Button
   - Button Text - "Back"
   - Button takes you back to the Setup1 screen.
 - Next Button
   - Button Text - "Next"
   - Button takes you to Setup3 screen.
+- Additional Notes:
+  - The image should probably also clearly show that the player needs to be at least a few feet away from the screen.
 
 
 ## 4. Setup 3
@@ -77,6 +80,7 @@ Assets:
   - Instructional Text2 - currently "If you need, use the tilt mechanism to make adjustments."
 - Example Image
   - There needs to be an image that demonstrates/explains the tilt functionality.
+  - storyboard image: https://rutgers.app.box.com/file/2053553574234
 - Back Button
   - Button Text - "Back"
   - Button takes you back to the Setup2 screen.
@@ -99,6 +103,8 @@ Assets:
   - Instructional Text2 - currently "If possible avoid direct sunlight getting between you and your screen"
 - Example Image
   - There needs to be two images, one showing potential glare from direct sunlight and the other showing that light blocked.
+  - storyboard image 1: https://rutgers.app.box.com/file/2053547822304
+  - storyboard image 2: https://rutgers.app.box.com/file/2053549813507
 - Back Button
   - Button Text - "Back"
   - Button takes you back to the Setup3 screen.
@@ -225,14 +231,14 @@ Assets:
     - Cross Lateral
     - Vestibular
   - Image assets for options:
-    - Breathing
-    - Tactile
-    - Core Distal
-    - Head Tail
-    - Upper Lower
-    - Body Side
-    - Cross Lateral
-    - Vestibular
+    - Breathing - https://rutgers.app.box.com/file/2053556491160
+    - Tactile - https://rutgers.app.box.com/file/2053550073122
+    - Core Distal - https://rutgers.app.box.com/file/2053549155641
+    - Head Tail - https://rutgers.app.box.com/file/2053557621487
+    - Upper Lower - https://rutgers.app.box.com/file/2053556910479
+    - Body Side - https://rutgers.app.box.com/file/2053557705367
+    - Cross Lateral - https://rutgers.app.box.com/file/2053547548675
+    - Vestibular - https://rutgers.app.box.com/file/2053546777366
 
 - Additional Notes
   - This is the main "hub" for the game once setup is complete. It's the page that players will return to over and over.
@@ -241,27 +247,229 @@ Assets:
 
 ![Settings - Game Settings](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/10__Settings__Game-Settings.png)
 
+Settings - Game Settings
+Assets:
 
+- Banner
+  - Banner Background
+  - Banner Text - Settings - Game & Partner Settings"
+- Settings Button Row
+  - **These buttons do not match the previous used buttons (they're more rounded)**
+  - Game Settings - should probably be grayed out since we're already here.
+  - Visual Settings - launches Visual Settings page.
+  - Audio Settings - launches Audio Settings page.
+  - Credits/About - launches Credits/About page.
+  - Save and Back - returns to Main Menu.
+- Partner Select
+  - Partner Description Box
+    - Partner Image - David - https://rutgers.app.box.com/file/2053550478930
+    - Partner Name - "David"
+    - Partner Description - "David's passions include music and technology. You'll often find him with his headphones on, enjoying his favorite tunes which help him focus and relax. He's also fascinated by all things mechanical and digital, constatly tinkering with dagets and delving into the intricacies of computer systems."
+    - Age - "17"
+    - Fun Fact 1: "Favorite Food Kimchi Jegae"
+    - Fun Fact 2: "Tinkering Level: *****"
+  - Other Parner A
+    - Parner Image
+  - Other Parner B
+    - Parner Image
+- Game Option Buttons
+  - Game Speed Button
+    - Slow
+    - Medium
+    - Fast
+  - Game Mode Button
+    - Standing
+      - When changing from one mode to another, the other image should be loaded.
+      - Dave Standing: https://rutgers.app.box.com/file/2053550478930
+    - Sitting
+      - When changing from one mode to another, the other image should be loaded.
+      - Dave Sitting: https://rutgers.app.box.com/file/2053559680020
+- Additional Notes
+  - Why "Partner" and not "Character"?
+  - We need the name, description, age, and "fun facts" about each character.
+  - I'd avoid "slow" and instead use something like "Relaxed", and for faster speeds, "Moderate" and "Fast" or "Take it Easy", "Now We're Moving" and "Workout Mode"
+  - "Save and Back" button is potentially confusing.
+    - If I switch from visual to audio settngs, do I lose changes I made on the visual page?
+    - If I want to make sure to save my changes to video, I click save and back, then have to click settings on the main menu again, then click audio to make changes to that setting.
+    - Either we should auto-save changes or we should have separate save and exit buttons.
 
 ## 11. Settings - Sitting Mode
 
 ![Settings - Sitting Mode](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/11_Settings__Sitting_Mode.png)
 
+Same as 10. Settings - Game Settings, but with the character sitting.
+
 ## 12. Settings - Visual Settings
 
 ![Settings - Visual Settings](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/12__Settings__Visual-Settings.png)
+
+Visual Settings
+- Banner
+  - Banner Background
+  - Banner Text - "Settings/About - Visual Adjustments"
+- Button Row
+  - **These buttons do not match the previous used buttons (they're more rounded)**
+  - Game Settings - launches Game Settings page.
+  - Visual Settings - should probably be grayed out since we're already here.
+  - Audio Settings - launches Audio Settings page.
+  - Credits/About - launches Credits/About page.
+  - Save and Back - returns to Main Menu.
+- Example Display
+  - A small visual display of what the screen will look like as you select various options here. This will need to be a simulated screenshot from in-game.
+- Option Row - Contrast Levels
+  - Option Row Text - "Contrast Levels: Multiple options for visual clarity"
+  - Contrast Levels Button Row
+    - **These buttons do not match any previous buttons.**
+    - **The current setting should be highlighted in a different color to make it clear it is enabled.**
+    - Low
+    - Medium
+    - High
+- Option Row - Color Schemes
+  - Option Row Text - "Color Schemes: Alternative pallettes for color sensitivity"
+  - Color Schemes Button Row
+    - **These buttons do not match any previous buttons.**
+    - **The current setting should be highlighted in a different color to make it clear it is enabled.**
+    - Default
+    - Protanopia
+    - Deuteranopia
+    - Tritanopia
+- Option Row - Animation Intensity
+  - Option Row Text - "Animation Intensity: Adjustable for users with visual processing sensitivities"
+  - Animation Intensity Button Row
+    - **These buttons do not match any previous buttons.**
+    - **The current setting should be highlighted in a different color to make it clear it is enabled.**
+    - Default
+    - Low
+- Option Row - Text Size
+  - Option Row Text - "Text Size: Scalable text options for readability"
+  - Text Size Button Row
+    - **These buttons do not match any previous buttons.**
+    - **The current setting should be highlighted in a different color to make it clear it is enabled.**
+    - Default
+    - Large
+- Option Row - Visual Complexity
+  - Option Row Text - "Visual Complexity: Scalable text options for readability"
+  - Visual Complexity Button Row
+    - **These buttons were missing from the storyboard**
+- Additional Notes:
+    - Contrast Levels
+    - What's being affected by this? There are no design notes.
+    - Is this for the UI, for the character, for effects, for all of it?
+    - If just UI, we can say "Interface Contrast: Adjust visibility of menus and text"
+    - If for everything, "Display Contrast: Adjust on-screen element visibility"
+    - Would lower contrast ever help visibility?
+    - *Recommend*: "Visual Contrast
+    - *Recommend*: Default, Enhanced, and Maximum for options/
+  - Color Schemes: Alternative pallettes for color sensitivity
+    - *Recommend* "Color Vision Modes" instead of "Color Schemes"
+  - Animation Intensity: Adjustable for users with visual processing sensitivities
+    - "Animation Intensity" is very unclear -- is this screen motion?
+    - If this is motion on the screen, we should name this option something more clear
+      - Motion Settings"
+      - Screen Movement: Reduce animations and camera effects
+      - Options should be "Default" and "Reduced"
+    - Why are there only two options here? We could have Low and None.
+  - Text Scale:
+    - Why only 2 options?
+    - If Contrast is also about text and menus, it should be grouped with Text Size
+  - Visual Complexity: Simlified visual mode to reduce potential overwhelm
+    - The entire row of options for this setting is missing.
+    - Is this the amount of things on the screen? I assume so because of the word "overwhelm" but it's not clear.
+    - "potential overwhelm" is a very odd phrase - it seems weirdly clinical but also uncertain
+    - Is this controlling visual clutter, simplifying UI elements, removing background animations, removing any screen effects, all of the above?
 
 ## 13. Settings - Audio Settings
 
 ![Settings - Audio Settings](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/13__Settings__Audio-Settings.png)
 
+Audio Settings
+- Banner
+  - Banner Background
+  - Banner Text - "Settings/About - Audio Adjustments"
+- Button Row
+  - **These buttons do not match the previous used buttons (they're more rounded)**
+  - Game Settings - launches Game Settings page.
+  - Visual Settings - launches Video Settings page.
+  - Audio Settings - should probably be grayed out since we're already here.
+  - Credits/About - launches Credits/About page.
+  - Save and Back - returns to Main Menu.
+- Volume Levels TextBox
+  - Title: "Volume Levels:"
+  - Option Row: "Music" with a slider from off to max
+  - Option Row: "Effects" with a slider from off to max
+  - Option Row: "Narration" with a slider from off to max
+    - I think "Voice" is better.
+  - Additional Notes:
+    - While the audio settings are pretty standard in games these days, the difference between the video settings and audio settings is so dramatic it's almost jarring.
+    - **Shouldn't there be audio equivalents of "Animation Intensity" and "Visual Complexity"?**
+
 ## 14. Settings - Credits About
 
 ![Settings - Credits About](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/14__Settings_Credits-About.png)
 
+Credits/About
+- Banner
+  - Banner Background
+  - Banner Text - "Settings - Credits"
+- Button Row
+  - **These buttons do not match the previous used buttons (they're more rounded)**
+  - Game Settings - launches Game Settings page.
+  - Visual Settings - launches Video Settings page.
+  - Audio Settings - launches Audio Settings page.
+  - Credits/About - should probably be grayed out since we're already here.
+  - Save and Back - returns to Main Menu.
+- Text Box
+  - Text is as follows:
+  Brain Dance by Anne Green Gilbert
+  Natalie Schultz-Kahwaty (Mason Gross Dance)
+  Aaron Vaders-Collins
+  Richard Anderson (University Online Educational Services - UOES)
+  Michael Gradin (Assistant Director, University Online Educational Services - UOES)
+  Kenny Chen (University Online Educational Services - UOES) - Project Manager and Game Designer
+  Jackelinne Firme (University Online Educational Services - UOES)
+  Rangoli Mittal
+  Eric Yang
+  Grants:
+  GKV Foundation
+  NJ Health Foundation
+  Karma Foundation
+  Rutgers Innovation Awards
+- Additional Notes
+  - This is all over the place. Aaron has no work place listed, Rick has no title, Maka has a title in (), Kenny has a title after the (), Jackie has no title, etc.
+  - It has people who shouldn't be listed (Rangoli & Eric) and doesn't have any of the people who helped Natalie get the grant (like Jeff)
+  - We should check with Natalie on who else should be credited.
+  - We should check with each on how to credit them and their department.
+  - We should be consistent in how they're displayed, though we can separate by units if we'd like.
+  - Let's pick a format and be consistent.
+  - I'd rather we were verbose and clear here than be concise, so we can fluff this up a bit and allow scrolling on the credits page. IE:
+    - Inspired by Anne Green Gilbert's "Brain Dance". 
+    - Special thanks to Dr. Gilbert for very graciously allowing us to use her work for this project!
+    - Developed by Rutgers staff at Mason Gross School of the Arts and University Online Educational Services.
+    - etc ...
+
 ## 15. Music Player
 
 ![Music Player](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/15__Music_Player.png)
+
+Music Player
+- Banner
+  - Banner Background
+  - Banner Text - "Music Player"
+- There's no exit/escape button.
+- The UI is a pretty simple audio player with the following elements:
+  - "Cover Art" at the top, which appears to be the image used for the dance move
+  - "Song" Title
+  - "Artist"
+  - Percentage played play-bar
+  - time played / length of song
+  - List of "songs"
+- It's missing some features/functions
+  - Pause, Stop, Start, Rewind
+  - What happens if there are too many songs to display at once?
+- The "art" for the screen is the placeholder image for the camera scanning the room. I don't think we want the camera on the whole time, so we need something else to go here.
+  - Recommend that we playback the character doing the specific move, on a loop, while the song is playing.
+  - If we're getting 'fancy' let them choose which character dances (or just randomly select from the available models)
+  - For extra fancy, if we had time, I'd suggest a player would have to complete the activity to unlock the dancer on this screen.
 
 ## 16. Your Progress
 
@@ -306,6 +514,8 @@ Assets:
 ## 25. Dance Summary Screen 2 - Time Recorded
 
 ![Dance Summary Screen 2 - Time Recorded](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/25__Dance-Summary-Screen2__time-recorded.png)
+
+Clock Image used in storybaord: https://rutgers.app.box.com/file/2053549619743
 
 ## 26. Dance Summary and Totals - This Dance Plus Lifetime Totals
 
