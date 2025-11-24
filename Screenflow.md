@@ -463,37 +463,139 @@ Music Player
   - Percentage played play-bar
   - time played / length of song
   - List of "songs"
-- It's missing some features/functions
-  - Pause, Stop, Start, Rewind
-  - What happens if there are too many songs to display at once?
-- The "art" for the screen is the placeholder image for the camera scanning the room. I don't think we want the camera on the whole time, so we need something else to go here.
-  - Recommend that we playback the character doing the specific move, on a loop, while the song is playing.
-  - If we're getting 'fancy' let them choose which character dances (or just randomly select from the available models)
-  - For extra fancy, if we had time, I'd suggest a player would have to complete the activity to unlock the dancer on this screen.
-
+- Additional Notes:
+  - It's missing some features/functions
+    - Pause, Stop, Start, Rewind
+    - What happens if there are too many songs to display at once?
+  - The "art" for the screen is the placeholder image for the camera scanning the room. I don't think we want the camera on the whole time, so we need something else to go here.
+    - Recommend that we playback the character doing the specific move, on a loop, while the song is playing.
+    - If we're getting 'fancy' let them choose which character dances (or just randomly select from the available models)
+  
 ## 16. Your Progress
 
 ![Your Progress](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/16__Your-Progress.png)
+
+Your Progress
+- Banner
+  - Banner Background
+  - Banner Text - "Your Progress"
+- There's no exit/escape button.
+  - Character
+    - Maybe the most often selected character.
+  - Stats
+    - Stats "header" - "Lifetime"
+    - Stats Text:
+      - "Time Spent" - the total time spent in active sessions.
+      - "Total Points" - total points earned from active sessions.
+      - "Level" - "Level 5 Super Hero"
+- Additional Notes
+  - There is a lot implied by this screen.
+    - We'll need to track "real time" spent in activities.
+    - We'll need to track points earned through activities.
+      - We'll need to figure out a point scale.
+        - 10 points per 'action' ?
+        - Double points for each higher level of difficulty (10/20/40 points per action at the three levels of difficulty)?
+      - We'll need to figure out titles for each level (or remove the titles, or remove level completely)
+    - We'll need multiple accounts tracked in the game, so that if siblings play, each has individual stats.
+    - How do we decide which character to show here? Last played, most often played, something else?
+  - There needs to be a "back", "exit", or "Main Menu" button.
 
 ## 17. Dance Start - Description of Dance Benefits
 
 ![Dance Start - Description of Dance Benefits](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/17__Dance-Start__(description-of-dance-benefits).png)
 
+Dance Start
+- Banner
+  - **No banner**
+- Dance Description Box
+  - Dance Box background color ()
+  - Dance Move Name - "Cross Lateral"
+  - Selected Character shown on left 40%
+  - Dance Description shown on right 60%
+- Dance Description Button Row
+  - "Back" button - takes us back to the Main Menu/Choose Dance screen.
+  - "Demo" button - takes us to Dance-Demo1 screen.
+  - "Start" button - takes us to Dance-Start-Countdown
+- Additional Notes:
+  - The UI for the buttons is inconsistent across this storyboard, but we should make a choice and use it everywhere.
+
 ## 18. Dance Demo 1 - Description of Movements
 
 ![Dance Demo 1 - Description of Movements](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/18__Dance-Demo1__(description-of-movements).png)
+
+Dance Demo 1
+- Screen background - the screenshot here shows the "example" room, but earlier that was declared a placeholder
+  - We can have a simple plain background
+  - We should not show camera view, as it will have you, the player, in the background behind the character, and that could be confusing
+  - We could ask Jackie to create a "dance hall" background
+- Dance Title - "Cross Lateral" in the upper left corner.
+- The character in the center of the screen.
+- Dance Text
+  - "Welcome to Cross Lateral!"
+  - "We'll be doing Cross-body movements like touching opposite knee to elbow."
+- Additional Comments
+  - Unclear how we proceed from here
+    - Does it automatically move forward?
+    - Do we assume the player has a controller? Do they press a button to continue?
+    - Game could watch for a motion (thumbs up) but some people may not be able to do that motion.
 
 ## 19. Dance Demo 2 - Specific Movements
 
 ![Dance Demo 2 - Specific Movements](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/19__Dance-Demo2__(specific-movements).png)
 
-## 20. Dance Demo 3 - Are You Ready
+Dance Demo 2
 
+- Same title/background as Dance Demo 1
+- Dance Text
+  - We'll need to put the movement into texts - this will be based on Natalie's examples.
+    - "First watch me. Do this with your this. Catch the stars."
+- The character in the center of the screen.
+- Animation
+  - The character will need to perform this move(s) needed for this activity.
+  - There are icons (stars) and movement path graphics (a path that shows how the specific body part moves).
+- Additional Notes:
+  - I don't believe we have anything for these "paths" yet.
+  - This might be something we can pull from the motion data and draw based on that data?
+    - For example, if the animation for the move starts with hands together, and the data knows where the hands are, and knows where the hands need to be at the end of this subset of motions for this activity, the game could generate an image from point 1 (start position) to point 2 (end position) for each motion that's part of the full activity.
+    - Alternatively, we can design some very basic shapes 
+      - basically a column with a narrower start point and thicker end point
+        - This could be rotated as needed to direct from start to end.
+        - This could also be the path for the icons/stars
+          - which could also be animated to grow as they move through the path.
+- Additional Notes
+  - No clear way to advance here either. Does it autoadvance?
+
+## 20. Dance Demo 3 - Are You Ready
 ![Dance Demo 3 - Are You Ready](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/20__Dance-Demo3__(are-you-ready).png)
 
-## 21. Dance Start Countdown
+Dance Demo 3
 
+- Same title/background as Dance Demo 1
+  - Dance Text
+    - "Are you ready to give it a try?"
+    - "Let's do it together."
+- The character in the center of the screen.
+- Additional Notes
+  - Again, no way to advance
+    - "Are you ready?" implies that it should wait until you're ready.
+    - If we are auto advancing, the text should be changed to something like
+      - "I think we're ready to go."
+      - "Get ready!"
+
+## 21. Dance Start Countdown
 ![Dance Start Countdown](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/21__Dance-Start-Countdown.png)
+
+Dance Start Countdown
+
+- Dance Title
+  - The name of the activity is still in the left corner, same as Dance Demo 1
+- Character
+  - The character has moved to the left, centered around the 25% from the left side of the screen.
+  - The character will be animated with the moves from the dance
+- Camera Display
+  - The camera view is shown on the game, behind the character.
+  - The player is seen at the center of the screen.
+  - 
 
 ## 22. Dance Screen Example 1 - With Movement Targets
 
