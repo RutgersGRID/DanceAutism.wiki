@@ -1,5 +1,29 @@
 # Screenflow
 
+## General Notes
+
+1. All text should have a background behind it for contrast. We can't know what the color scheme of any room might be, so we need to ensure accessibility by putting backgrounds behind any text.
+2. For simplicity, we should decide on a font size/height and weight (bold, bolder, etc) for the summary banners and style the rest of the text based on those.
+   1. Banner as Header1 (I don't think Unity uses html headers, just using this as a placeholder name). We can try something like 36pt, bold for the summaries.
+   2. Button Text as Header2, 30pt, bold?
+   3. Instructional Text during setup doesn't need to be as big or bold, so perhaps 24pt?
+   4. Dance text - text meant to be seen on a screen that shows the player or character in the center of the screen - should also be large and clear. I'd use the same size as the banner, 36pt, but not use bold.
+   5. Other text (like character backgrounds on the character select screen) can probably also be 24pt.
+   6. All these numbers should be defaults -- there should be a control that lets you increase/decrease size in settings (probably with a max and min).
+3. For additional simplicity, I suggest the creation of several commonly used 'zones'.
+   1. Banner zone - Always 15% of the screen height, always moved about 3% from the top edge of the screen
+   2. Low Button Row
+      1. Used during setup screens and game settings.
+      2. Always about 15% of the screen height (should be built around the font size we choose), and spaced evently (flex: spaced-evenly)
+   3. High Button Row
+      1. Used for Main Menu screen and Settings screens
+      2. Same size/height as the Low Button Row, but located just below the banner area.
+4. Nearly all "bells and whistles" features should be enabled/disabled in settings.
+   1. Perhaps the player wants to turn off distracting audio cues, or the animated stars, the character, or even the camera (for guidance mode with no visual feedback).
+5. Some sort of controller is needed. There are menus and settings and such that need to be modified. Doing this all with gestures could be quite difficult, especially for anyone with mobility issues. We need to make sure there are basic controller functions.
+6. There are several screens with no obvious way of moving forward.
+   1. There should probably be an exit/back button on all screens, always in the same place, that can be used with any connected controller/mouse OR a gesture like pointing up.
+
 ## 1. Title Screen
 
 ![Title Screen](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/1__Title-Screen.png)
@@ -11,13 +35,20 @@ Assets:
   - Banner Background (this background can be used reused)
   - Banner Text - currently "Welcome to the Brain Dance Game"
 - Characters
-  - image of each character
+  - image of each character as a group
+  - centered
+  - taking up about 50% of the screen height
+- Main Text area
+  - "Welcome to the Brain Dance Game"
+  - "Introduction Text. Concept"
 - Start Button
   - Button Background
   - Button Text - "Start"
   - Start Button takes you to first screen of the Setup.
 - Additional Notes:
   - Once setup has been complete, the Start Button should not make you go through it again.
+  - I don't think we need both the Banner welcome AND the text welcome. I vote we remove the banner from this screen/scene.
+  - I don't really know what "Introduction Text. Concept" is for -- I don't think it's needed. If we want an "About", then make it a seperate menu item on the menu screen or put it under settings (which is where it is in the storyboard)
 
 ## 2. Setup 1
 
@@ -513,6 +544,7 @@ Dance Start
   - Selected Character shown on left 40%
   - Dance Description shown on right 60%
 - Dance Description Button Row
+  - Centered top/bottom about 20% up from the bottom screen edge.
   - "Back" button - takes us back to the Main Menu/Choose Dance screen.
   - "Demo" button - takes us to Dance-Demo1 screen.
   - "Start" button - takes us to Dance-Start-Countdown
@@ -531,6 +563,7 @@ Dance Demo 1
 - Dance Title - "Cross Lateral" in the upper left corner.
 - The character in the center of the screen.
 - Dance Text
+  - The text is centered and starts about 1/3rd up from the bottom of the screen.
   - "Welcome to Cross Lateral!"
   - "We'll be doing Cross-body movements like touching opposite knee to elbow."
 - Additional Comments
@@ -547,12 +580,13 @@ Dance Demo 2
 
 - Same title/background as Dance Demo 1
 - Dance Text
+  - The text is centered and starts about 1/3rd up from the bottom of the screen.
   - We'll need to put the movement into texts - this will be based on Natalie's examples.
-    - "First watch me. Do this with your this. Catch the stars."
+    - "First watch me. Do this with your *body part*. Catch the stars."
 - The character in the center of the screen.
 - Animation
-  - The character will need to perform this move(s) needed for this activity.
-  - There are icons (stars) and movement path graphics (a path that shows how the specific body part moves).
+  - The character will need to perform the move(s) needed for this activity.
+    - There are icons (stars) and movement path graphics (a path that shows how the specific body part moves).
 - Additional Notes:
   - I don't believe we have anything for these "paths" yet.
   - This might be something we can pull from the motion data and draw based on that data?
@@ -562,8 +596,9 @@ Dance Demo 2
         - This could be rotated as needed to direct from start to end.
         - This could also be the path for the icons/stars
           - which could also be animated to grow as they move through the path.
-- Additional Notes
+  - Do we also need some sort of animation to specifically imply the movement. Like a pulse or arrow or something that shows "hand goes this way"?
   - No clear way to advance here either. Does it autoadvance?
+  - Is it just one movement example for each movement type?
 
 ## 20. Dance Demo 3 - Are You Ready
 ![Dance Demo 3 - Are You Ready](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/20__Dance-Demo3__(are-you-ready).png)
@@ -571,9 +606,9 @@ Dance Demo 2
 Dance Demo 3
 
 - Same title/background as Dance Demo 1
-  - Dance Text
-    - "Are you ready to give it a try?"
-    - "Let's do it together."
+- Dance Text
+  - "Are you ready to give it a try?"
+  - "Let's do it together."
 - The character in the center of the screen.
 - Additional Notes
   - Again, no way to advance
@@ -589,40 +624,181 @@ Dance Start Countdown
 
 - Dance Title
   - The name of the activity is still in the left corner, same as Dance Demo 1
+- Dance Text
+  - The text is now centered on the screen (both top to bottom and left to right)
+  - "3...2...1... Begin"
 - Character
   - The character has moved to the left, centered around the 25% from the left side of the screen.
-  - The character will be animated with the moves from the dance
+  - The character will be animated with the moves from the dance.
 - Camera Display
   - The camera view is shown on the game, behind the character.
   - The player is seen at the center of the screen.
-  - 
+- Additional Notes / Questions
+  - Does the countdown show up as "3 ..." then "2 ..." etc, or all together like on the image?
 
 ## 22. Dance Screen Example 1 - With Movement Targets
 
 ![Dance Screen Example 1 - With Movement Targets](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/22__Dance-Screen-Example1__(with-movement-targets).png)
 
+Dance Screen Example - this is the actual gameplay (labeled example because it was an example in the storyboard)
+
+- Dance Title
+  - Still in the upper left corner
+- Dance Text
+  - The text is centered and starts about 1/3rd up from the bottom of the screen.
+  - We'll need to put the movement into texts - this will be based on Natalie's examples.
+    - "First watch me. Do this with your *body part*. Catch the stars."
+- Character Animations
+  - Character is still on the left, animated to do the activity.
+- Dance Guides and animations
+  - The 'motion tracks' need to be added.
+  - stars need to be added
+  - any 'move this way' animations (pulse/arrows) need to be added.
+- Dance Instruction Audio
+  - Are we using voice? It needs to play here, at the right timing for the movements.
+    - "Lift your arms and reach out side to side" or whichever for when someone is doing a T-pose.
+- Additional Notes / Questions:
+  - Is there a break down of the individual moves and a description for each? A set of wav or mp3 files Rick can play as needed?
+  - Is the character doing moves the player should be mirroring (which is what Natalie was doing) or is the character doing the next move. I think there were notes that implied the second, but I think we should do the first.
+
 ## 23. Dance Screen Example 2 - With Game Feedback
 
 ![Dance Screen Example 2 - With Game Feedback](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/23__Dance-Screen-Example2__(with-game-feedback).png)
+
+Dance Screen Example 2
+
+- This is largely the same as Dance Screen Example 2, except:
+- Feedback Text
+  - Text that acknowledges and encourages players appears here.
+  - The text is currently at the same space as the Dance Text, which means it will either displacing instruction or the game will be going back and forth from instruction and praise.
+  - The text should be moved -- either all the way to the bottom or all the way to the top. I suggest bottom.
+  - The feedback text should be in a different color from the instructional text, to differentiate them. I think the feedback text should consistently be the same color all the time, however. (in some dance games, bad moves get a red "bad" feedback and good results are in green and blue -- we should have the same color for feedback the whole time, a different color from the instructions).
+- Feedback Audio
+  - Unclear from storyboard, but is there also a bit of audio feedback here?  "Great job!"  "Good"  "Keep going!"
 
 ## 24. Dance Screen Example 3 - Activity Complete
 
 ![Dance Screen Example 3 - Activity Complete](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/24__Dance-Screen-Example3__(activity-complete).png)
 
+Dance Screen Example 3
+
+- This screen has much of the same elemtns of Dance Demo 1
+- Screen background - the screenshot here shows the "example" room, but earlier that was declared a placeholder
+  - We can have a simple plain background
+  - We should not show camera view, as it will have you, the player, in the background behind the character, and that could be confusing
+  - We could ask Jackie to create a "dance hall" background
+- Dance Title - 
+  - The dance title is replaced with "Complete!" in the upper left corner.
+  - I suggest it be "*Name of move* Complete!", so "Cross Lateral Complete!" in this case.
+- The character in the center of the screen.
+- Dance Text
+  - The text is centered and starts about 1/3rd up from the bottom of the screen.
+  - "Well done! Keep at it everyday to improve youself."
+- Additional Comments
+  - Unclear how we proceed from here
+    - Does it automatically move forward?
+  - The light/medium green text on top of the blue-green pants on the character is a decent example of the need for better contrast.
+  - I don't think we should prescribe doing the exercise "everyday" because for some people that may not be possible. Just "Keep at it!" or "Keep at it to improve yourself!"
+
 ## 25. Dance Summary Screen 1 - Playback Recorded Arm Movement and Points Earned
 
 ![Dance Summary Screen 1 - Playback Recorded Arm Movement and Points Earned](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/25__Dance-Summary-Screen1__playback-recorded-arm-movement-and-points-earned.png)
+
+Dance Summary Screen 1
+
+- Summary banner at the top, same place as earlier banners.
+  - "Summary"
+  - I think this should include the exercise name, "Cross Lateral Summary"
+- Movement pattern box
+  - Large box with a white background.
+  - Upper 3/4s of the screen
+    - Some sort of indication of the movements made by the player during the exercise.
+    - Unclear if it's just the hands? It doesn't seem to have anything low enough to be feet.
+  - Some Stars
+    - I don't know what these are or what they're for.
+    - They also a different star than was used elsewhere.
+  - Bottom 1/4 of the screen
+    - Points earned during this exercise
+    - "*###* Points"
+- Additional Comments
+  - Unclear how we proceed
 
 ## 25. Dance Summary Screen 2 - Time Recorded
 
 ![Dance Summary Screen 2 - Time Recorded](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/25__Dance-Summary-Screen2__time-recorded.png)
 
-Clock Image used in storybaord: https://rutgers.app.box.com/file/2053549619743
+
+- Summary banner at the top, same place as earlier banners.
+  - "Summary"
+  - I think this should include the exercise name, "Cross Lateral Summary"
+- Additional Time Added Text
+  - "+ # Mins" with the # of minutes moved during the exercise
+  - This is about 40% down from the top.
+- Additional Time Added Image
+  - taking up about the bottom 50% of the screen.
+  - centered around the mid point of top/bottom and left/right of bottom 50%
+  - This uses a clock image
+  - Clock Image used in storybaord: https://rutgers.app.box.com/file/2053549619743
+- Addition Notes
+  - I'm not sure this page is useful in any meaningful way.
+  - I'd suggest we skip it and just move directly to the screen 26.
 
 ## 26. Dance Summary and Totals - This Dance Plus Lifetime Totals
 
 ![Dance Summary and Totals - This Dance Plus Lifetime Totals](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/26__Dance-Summary-and-Totals__(this-dance-plus-lifetime-totals).png)
 
+- Banner
+  - "Your Progress"
+- Character
+  - The chosen character is centered in the left third of the screen and should take up about 80% of the height of the space.
+- Scoring Text Area
+  - Unlike most chunks of text, this one does not have a text box and background -- it should to match stylistically, and to give a background that ensures the text it legible/accessible.
+  - Top area:
+    - Starts about 25% down from the top of the screen.
+    - "This Session" should be a banner header and should be something like "Progress This Session"
+    - "Points: ###" - I suggest "### Points added"
+    - "Time: #mins" - I don't see a need to abbrieviate minutes. I also suggest "# minutes" instead.
+  - Bottom area:
+    - Starts about 60% down frmo the top of the screen.
+    - "Lifetime"
+      - "Time Spent: total amount of playtime"
+      - "Total Points: total # of points"
+      - "Level 5 Super Hero"
+- Additional Comments:
+  - Lifetime stats mean we need to track each player individually. For purposes of getting the tech demo out, I believe this is a "nice to have" and not a "must have" feature.
+  - "Level 5 Super Hero" also requires some sort of leveling system with titles and points needed to level - again, drop it for the demo, but if we're keeping it, we need to set up a leveling system.
+    - "Level 1: Beginner"
+    - "Level 2: "Shaking Loose"
+    - etc ...
+  - I suggest deformalizing the screen a little.
+    - "### Points Earned" instead of "Points: ###" 
+    - "+# Minutes Added" instead of "Time: #mins"
+  - I also don't like "session" because it's unclear if it's just this last exercise we did or everything we did while playing for the last 30 minutes.
+    - I suggest "You Just Earned", which combined with the changes to points/time makes it
+    You Just Earned
+      336 Points
+      4 Minutes
+  - I'd also deformalize the Lifetime numbers.
+    - "### Points"
+    - "### Time Spent Playing"
+    - Title in quotes on the screen "Super Hero (level 5)"
+  - No clear way to proceed.
+
 ## 27. Dance - Done or Retry
 
 ![Dance - Done or Retry](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/27__Dance__Done-or-Retry.png)
+
+Done or Retry screen
+
+- Camera view
+  - The camera view is on.
+- Buttons
+  - There's a button row centered from top to bottom of the screen.
+  - Buttons are nearly 3 times larger than usual.
+  - They're space evenly (about the same space between them as between the left edge and first button and right edge and second/last button)
+- Additional Comments
+  - For some reason, this screen has an entirely different style of buttons. It shouldn't.
+    - Make the buttons the default size.
+    - Move them to the bottom, perhaps 20% up from the edge.
+  - I'm not sure why we have the camera on here.
+  
