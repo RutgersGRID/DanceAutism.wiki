@@ -14,7 +14,7 @@
    1. Banner zone - Always 15% of the screen height, always moved about 3% from the top edge of the screen
    2. Low Button Row
       1. Used during setup screens and game settings.
-      2. Always about 15% of the screen height (should be built around the font size we choose), and spaced evently (flex: spaced-evenly)
+      2. Always about 15% of the screen height (should be built around the font size we choose), and spaced evenly (flex: spaced-evenly)
    3. High Button Row
       1. Used for Main Menu screen and Settings screens
       2. Same size/height as the Low Button Row, but located just below the banner area.
@@ -48,7 +48,7 @@ Assets:
 - Additional Notes:
   - Once setup has been complete, the Start Button should not make you go through it again.
   - I don't think we need both the Banner welcome AND the text welcome. I vote we remove the banner from this screen/scene.
-  - I don't really know what "Introduction Text. Concept" is for -- I don't think it's needed. If we want an "About", then make it a seperate menu item on the menu screen or put it under settings (which is where it is in the storyboard)
+  - I don't really know what "Introduction Text. Concept" is for -- I don't think it's needed. If we want an "About", then make it a separate menu item on the menu screen or put it under settings (which is where it is in the storyboard)
 
 ## 2. Setup 1
 
@@ -82,7 +82,7 @@ Assets:
   - Banner Background
   - Banner Text - currently "Webcam height 2/7"
 - Instruction
-  - Instructional Text - currently "Set the webcam up to your eye level where you plan on paying sitting or standing"
+  - Instructional Text - currently "Set the webcam up to your eye level where you plan on playing, sitting or standing."
 - Example Image
   - There needs to be an image that demonstrates/explains the eye-level need
   - storyboard image: https://rutgers.app.box.com/file/2053549965527
@@ -124,18 +124,37 @@ Assets:
 ![Setup 4](https://raw.githubusercontent.com/RutgersGRID/DanceAutism/main/Screenflow_Images/5__Setup4.png)
 
 Setup4 - Lighting
+
+**This screen is a safety check, not a picture-quality one.** The constraint is two-sided, and the two
+sides protect different things:
+
+- **Too dark → the player can't see.** They are about to move around a space they cannot properly see,
+  and they may not spot items they could trip over.
+- **Too bright → the camera can't see.** Direct sunlight through a window washes out the feed and pose
+  detection degrades.
+
+The copy must give the *reason*, not just the instruction. "Make sure your room is well lit" tells a
+player what to do but not what they are protecting themselves from, and players who need explicit
+reasoning are badly served by that.
+
 Assets:
 
 - Banner
   - Banner Background
   - Banner Text - currently "Lighting 4/7"
 - Instruction
-  - Instructional Text1 - currently "Next, let's make sure your room is well lit overall."
-  - Instructional Text2 - currently "If possible avoid direct sunlight getting between you and your screen"
+  - Instructional Text1 - "Make sure you can see your whole space clearly."
+  - Instructional Text2 - "If it's too dark you might not see something you could trip on."
+  - Instructional Text3 - "If sunlight shines into the camera, it can't see you properly."
 - Example Image
-  - There needs to be two images, one showing potential glare from direct sunlight and the other showing that light blocked.
-  - storyboard image 1: https://rutgers.app.box.com/file/2053547822304
-  - storyboard image 2: https://rutgers.app.box.com/file/2053549813507
+  - Three images, shown side by side at equal size: **too dark** (obstacles hard to make out),
+    **glare** (direct sunlight into the camera), and **just right**.
+  - The earlier version of this screen showed only two images — glare, and that light blocked — so the
+    too-dark half of the constraint had no picture and no words. The dark case is the safety case and
+    needs to be shown.
+  - storyboard image (glare): https://rutgers.app.box.com/file/2053547822304
+  - storyboard image (blocked): https://rutgers.app.box.com/file/2053549813507
+  - storyboard image (too dark): TO BE MADE
 - Back Button
   - Button Text - "Back"
   - Button takes you back to the Setup3 screen.
