@@ -2,6 +2,83 @@
 
 The Brain Dance Game follows a phased development approach to ensure thorough testing and refinement at each stage. This roadmap outlines the progression from concept to completed product, with clear milestones and deliverables.
 
+## Where we are now (updated 2026-10-16)
+
+The **vertical slice (Phase 2) is nearly complete**, and the first part of Phase 4 has started early: all
+eight BrainDance components can now be played, with draft moves. The work left before the grant-committee
+demo is testing and tuning, not new features.
+
+Each feature has a plan in the game repo's [`Assets/Plans/`](https://github.com/RutgersGRID/Movement4Brain/tree/main/Assets/Plans) folder, with what
+was built and what the playtests found. Follow-ups are [GitHub issues](https://github.com/RutgersGRID/Movement4Brain/issues).
+
+### Done
+
+- **The whole flow of the game:** title, room and camera setup, main menu, settings, music player,
+  progress, dance start and demos, countdown, the dance, summary, and done or retry.
+- **Body tracking on the player's own computer:** Google's MediaPipe Pose Landmarker, which includes a
+  person detector, so an empty room or a player close to a laptop is no longer mistaken for a body
+  ([plan](https://github.com/RutgersGRID/Movement4Brain/blob/main/Assets/Plans/mediapipe-tracking.md)). No camera frames or body positions leave the device.
+- **Three ways to play, all first-class:** standing, sitting with the chair in view, and sitting close to
+  the camera at a desk. Each has its own moves, made from the body parts that position can show.
+- **The dance stage** ([plan](https://github.com/RutgersGRID/Movement4Brain/blob/main/Assets/Plans/dance-stage.md)): a side rail holds all the words, so nothing is written
+  over the player. Before a dance it checks the player is framed and names the one thing to fix ("tilt your
+  camera down a little"). The state is shown big: *Get in the picture*, *Ready!*, *Dancing!*, *Paused*,
+  *Complete!*. When a dance ends the player stays in the camera, and can dance again, try another way of
+  playing, or go on to the next dance.
+- **How a dance feels** ([plan](https://github.com/RutgersGRID/Movement4Brain/blob/main/Assets/Plans/dance-feel.md)): a move counts when it is held for a moment (longer or
+  shorter with Game Speed), so nothing happens by accident. Targets are measured on the body, so they work
+  near or far from the camera. Players start by raising a hand (beside the face at the desk) or pressing Start.
+- **A beat for each component** ([plan](https://github.com/RutgersGRID/Movement4Brain/blob/main/Assets/Plans/dance-beat.md)): tempos from the soundtrack (Cross-Lateral is
+  100 BPM), a 1-2-3-4 count and "On the beat!". The beat guide can be turned off.
+- **All eight components playable** ([plan](https://github.com/RutgersGRID/Movement4Brain/blob/main/Assets/Plans/all-patterns.md)) in every way of playing, one after another.
+  Cross-Lateral is the most developed. The moves for the other seven are **placeholders** until Natalie's
+  choreography arrives.
+- **Accessibility settings:** text size, contrast, colour-vision palettes, reduced screen movement, and
+  toggles for the beat guide, the partner character and the camera picture itself.
+- **A macOS app** that builds and passes its start-up self-check.
+
+### Before the committee demo
+
+| Task | Issue |
+|---|---|
+| Rebuild the macOS app and play a full dance in it, on the demo machine | [#121](https://github.com/RutgersGRID/Movement4Brain/issues/121) |
+| Play all eight components in every way of playing, and tune the moves that are slow to land | [#118](https://github.com/RutgersGRID/Movement4Brain/issues/118) |
+| Check the hand-up start for seated players | [#110](https://github.com/RutgersGRID/Movement4Brain/issues/110) |
+| Check that stepping out of the picture mid-dance pauses the dance | [#107](https://github.com/RutgersGRID/Movement4Brain/issues/107) |
+| Make text fit at large sizes on three older screens | [#122](https://github.com/RutgersGRID/Movement4Brain/issues/122) |
+| Nice to have: arrows and outlines for the new kinds of move (lean, tilt, keep still) | [#117](https://github.com/RutgersGRID/Movement4Brain/issues/117) |
+
+### Waiting on others
+
+| What | Who | Issue |
+|---|---|---|
+| The real moves for all eight components, in all three ways of playing (including what "lower body" means when seated) | Natalie | [#114](https://github.com/RutgersGRID/Movement4Brain/issues/114) |
+| The music in the game's sound banks, so the beat can follow the music | whoever holds the FMOD Studio project | [#115](https://github.com/RutgersGRID/Movement4Brain/issues/115) |
+| A licence for the code | the team | [#113](https://github.com/RutgersGRID/Movement4Brain/issues/113) |
+| Update Screenflow §24: the dance now finishes in the camera | spec owners | [#116](https://github.com/RutgersGRID/Movement4Brain/issues/116) |
+| Confirm the funding acknowledgement and team list in the README | the team | — |
+
+### After the slice
+
+- Remove the old pose-tracking code ([#119](https://github.com/RutgersGRID/Movement4Brain/issues/119)).
+- Test on Windows and on older, slower computers ([#120](https://github.com/RutgersGRID/Movement4Brain/issues/120)).
+- An animated partner character who dances along.
+- Older follow-ups: controller support on the Music Player slider ([#98](https://github.com/RutgersGRID/Movement4Brain/issues/98)) and the camera settings page
+  ([#95](https://github.com/RutgersGRID/Movement4Brain/issues/95)), standing and seated orientation ([#92](https://github.com/RutgersGRID/Movement4Brain/issues/92), [#91](https://github.com/RutgersGRID/Movement4Brain/issues/91)), beatmap documentation ([#93](https://github.com/RutgersGRID/Movement4Brain/issues/93)), art from
+  Figma ([#90](https://github.com/RutgersGRID/Movement4Brain/issues/90)), developer-tool bugs and clean-ups ([#100](https://github.com/RutgersGRID/Movement4Brain/issues/100), [#101](https://github.com/RutgersGRID/Movement4Brain/issues/101)).
+- Then the rest of Phase 4 and Phase 5 below: achievements, the Hub World, and IRB-approved testing with
+  players.
+
+**User Impact Assessment:**
+- **Alex:** Every extra (sounds, beat guide, partner, even the camera picture) can be turned off
+- **Jamie:** One big state word at a time, and one thing to fix, said plainly
+- **Maya:** Desk play works close to a laptop, with no room to clear
+- **Dr. Taylor:** The choreography comes from the dance partner, not from the developers
+
+---
+
+The phases below are the plan as written in 2025. They are kept as the project's overall shape.
+
 ## Phase 1: Concept Development (Completed)
 
 ### Objectives
@@ -22,7 +99,7 @@ The Brain Dance Game follows a phased development approach to ensure thorough te
 - **Jamie & Alex:** Careful consideration of neurodivergent needs from inception
 - **Dr. Taylor:** Evidence-based foundation aligned with therapeutic goals
 
-## Phase 2: Vertical Slice Development (Current)
+## Phase 2: Vertical Slice Development (Current, nearly complete)
 
 ### Objectives
 - Create polished implementation of Cross-Lateral component
@@ -38,7 +115,7 @@ The Brain Dance Game follows a phased development approach to ensure thorough te
 - Integrated "soothe" and "groove" audio elements
 - Technical testing documentation
 
-**Current Development Focus:**
+**Development Focus (2025):**
 - Movement4Motion (m4m) tool implementation for pose detection
 - Depth mapping visualization options
 - Cross-lateral movement pattern recognition
@@ -81,7 +158,7 @@ The Brain Dance Game follows a phased development approach to ensure thorough te
 - **Maya:** Flexibility and variable session design considered
 - **Dr. Taylor:** Professional interface aligned with therapeutic documentation
 
-## Phase 4: Full Prototype Development
+## Phase 4: Full Prototype Development (started: all eight components playable with draft moves)
 
 ### Objectives
 - Expand from vertical slice to complete implementation
@@ -187,7 +264,7 @@ The Brain Dance Game follows a phased development approach to ensure thorough te
 - Academic research funding for outcome studies
 - Potential for educational technology funding streams
 
-## Timeline Projections
+## Timeline Projections (original, 2025)
 
 - **Phase 1:** Completed
 - **Phase 2:** Q2 2025 (Current phase)
@@ -196,7 +273,7 @@ The Brain Dance Game follows a phased development approach to ensure thorough te
 - **Phase 5:** Q1 2026
 - **Phase 6:** Q2 2026
 
-**Note:** Timeline subject to adjustment based on funding, development progress, and research requirements.
+**Note:** As of October 2026, Phase 2 is finishing. Timeline subject to adjustment based on funding, development progress, and research requirements.
 
 ## Risk Assessment & Mitigation
 
