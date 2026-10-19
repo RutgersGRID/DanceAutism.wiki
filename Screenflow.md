@@ -482,7 +482,6 @@ Credits/About
   Grants:
   GKV Foundation
   NJ Health Foundation
-  Karma Foundation
   Rutgers Innovation Awards
 - Additional Notes
   - This is all over the place. Aaron has no work place listed, Rick has no title, Maka has a title in (), Kenny has a title after the (), Jackie has no title, etc.

@@ -14,10 +14,10 @@ A budget justification was prepared for a calendar year 2023 grant from the NJ H
 
 - [Link to grant document on monday](https://rudocs.monday.com/boards/5450147883/pulses/8268563380)
 
-### Secured & Potential Future Funding
+### Applied & Potential Future Funding
 
 **Karma Foundation**
-We have successfully secured a grant from The Karma Foundation.
+We applied to The Karma Foundation, but **we do not have this funding** (confirmed 2026-10-19). Don't credit it anywhere.
 * **Website:** [https://www.karmafoundation.org/the-karma-foundation/](https://www.karmafoundation.org/the-karma-foundation/)
 
 **Rutgers Innovation Awards**

@@ -57,6 +57,7 @@ was built and what the playtests found. Follow-ups are [GitHub issues](https://g
 | A licence for the code | the team | [#113](https://github.com/RutgersGRID/Movement4Brain/issues/113) |
 | Update Screenflow §24: the dance now finishes in the camera | spec owners | [#116](https://github.com/RutgersGRID/Movement4Brain/issues/116) |
 | Confirm the funding acknowledgement and team list in the README | the team | — |
+| Review what the game would record for the longitudinal study (study session log), and answer its seven questions | IRB owner | [#126](https://github.com/RutgersGRID/Movement4Brain/issues/126) |
 
 ### After the slice
 
